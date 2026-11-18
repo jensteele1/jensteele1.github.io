@@ -6,6 +6,14 @@ author_profile: true
 ---
   
     
+## New Book: *Think Like a Scientist* (Bloomsbury, January 7, 2027)
+
+[![Think Like a Scientist](/images/think-like-a-scientist-cover.png){:height="260" width="181"}](/think-like-a-scientist/)  
+**[Think Like a Scientist: A Toolkit for Tackling Life's Overwhelming Questions and Making Great Decisions](/think-like-a-scientist/)**  
+*"Lively debut... a persuasive and accessible case for the value of independent thought."* —*Publishers Weekly*  
+Steele, J. L. (2027). New York: Bloomsbury. ISBN-13: 979-8-216-37592-0. Hardcover, ebook, and audiobook.  
+**[Learn more, read the praise, and preorder &rarr;](/think-like-a-scientist/)**
+
 [Books by Jennifer L. Steele on *Goodreads*](https://www.goodreads.com/author/list/1415033.Jennifer_L_Steele)
  
   
